@@ -15,7 +15,7 @@ function json(data, statusCode = 200, headers = {}) {
 }
 
 async function provider(fields) {
-  const apiKey = process.env.IGPROVIDER_API_KEY;
+  const apiKey = process.env.API_KEY;
   if (!apiKey) throw new Error("Falta configurar IGPROVIDER_API_KEY en las variables de entorno de Netlify.");
   const body = new URLSearchParams({ key: apiKey, ...fields });
   const response = await fetch(API_URL, {
