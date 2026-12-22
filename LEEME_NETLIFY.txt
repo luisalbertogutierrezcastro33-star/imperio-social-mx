@@ -1,0 +1,28 @@
+IMPERIO SOCIAL MX — paquete preparado para Netlify
+
+ESTRUCTURA
+- public/: página web y recursos visuales.
+- netlify/functions/api.js: API del servidor, login, saldo y pedidos.
+- netlify.toml: configuración de publicación y rutas /api/*.
+
+IMPORTANTE
+- No contiene claves API ni contraseñas.
+- No pegues secretos en index.html ni en api.js.
+- El backend de IGProvider necesita los tres valores configurados como variables de entorno en Netlify:
+  1) IGPROVIDER_API_KEY
+  2) ADMIN_PASSWORD
+  3) SESSION_SECRET (cadena aleatoria larga, mínimo 32 caracteres)
+
+PUBLICACIÓN RECOMENDADA
+1) Crea un repositorio privado en GitHub y sube el contenido de esta carpeta (imperio_cloudflare) a la raíz del repositorio.
+2) En Netlify, elige Add new site / Import an existing project y conecta ese repositorio.
+3) Build command: dejar vacío.
+4) Publish directory: public
+5) Functions directory: netlify/functions
+6) Antes de publicar, configura las tres variables anteriores en Site configuration / Environment variables.
+7) Publica el sitio y comprueba primero que cargue la página y el catálogo.
+8) No envíes pedidos reales hasta verificar servicio, enlace, cantidad y saldo.
+
+NOTA
+Netlify no despliega funciones de servidor mediante una simple carga de archivos estáticos. Por eso este paquete debe publicarse conectando un repositorio Git o usando Netlify CLI. La opción Git es la más sencilla desde el panel web.
+El Worker original de Cloudflare no se modifica y puede conservarse como respaldo.

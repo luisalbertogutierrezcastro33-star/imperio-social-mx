@@ -1,0 +1,41 @@
+IMPERIO SOCIAL MX — versión futurista para Cloudflare Workers
+
+IMPORTANTE
+- Este paquete se despliega con Wrangler (Cloudflare Workers + Static Assets).
+- NO subas api.php ni config.php: esta versión ya no usa PHP.
+- No pegues tu API key dentro de index.html ni src/index.js.
+
+Antes de desplegar, configura estos tres secretos en Cloudflare:
+1) IGPROVIDER_API_KEY = tu clave API vigente de IGProvider.
+2) ADMIN_PASSWORD = una contraseña fuerte y exclusiva para el panel.
+3) SESSION_SECRET = una cadena aleatoria larga (mínimo 32 caracteres).
+
+Despliegue desde una computadora con Node.js y Wrangler:
+1) Abre una terminal en esta carpeta.
+2) Ejecuta: npx wrangler login
+3) Ejecuta: npx wrangler secret put IGPROVIDER_API_KEY
+4) Ejecuta: npx wrangler secret put ADMIN_PASSWORD
+5) Ejecuta: npx wrangler secret put SESSION_SECRET
+6) Ejecuta: npx wrangler deploy
+
+El Worker sirve public/index.html y gestiona /api/services, /api/login,
+/api/logout, /api/balance y /api/order.
+
+La ruta de pedidos realiza una orden REAL al proveedor. No pulses “Enviar pedido”
+para probar hasta confirmar que el servicio, enlace, cantidad y saldo son correctos.
+
+Esta versión todavía no incluye cobro a clientes, registro de usuarios,
+base de datos, historial de pedidos ni panel multiusuario.
+
+CAMBIO VISUAL
+- Se renovó el fondo, tarjetas, navegación, botones y campos con estética futurista azul neón y detalles dorados.
+- Se conservaron las rutas y la lógica existente del Worker y del panel.
+- No se añadieron claves API ni contraseñas al paquete.
+
+MASCOTA DE MARCA
+- Se añadió el personaje Súper Androide como imagen local en public/androide-imperio.png y se integró visualmente en la portada.
+
+DISEÑO VISUAL DE REFERENCIA
+- Portada reconstruida como composición real de página: marca, Súper Androide, iconos de redes, llamada a la acción y tarjetas visuales.
+- Los textos y botones son elementos HTML reales; no se usa una captura completa como fondo.
+- Se conserva src/index.js y la lógica de catálogo, acceso de administrador y pedidos.

@@ -1,0 +1,36 @@
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+
+[[redirects]]
+  from = "/api/services"
+  to = "/.netlify/functions/api?route=/services"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/login"
+  to = "/.netlify/functions/api?route=/login"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/logout"
+  to = "/.netlify/functions/api?route=/logout"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/balance"
+  to = "/.netlify/functions/api?route=/balance"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/order"
+  to = "/.netlify/functions/api?route=/order"
+  status = 200
+  force = true

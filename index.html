@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IMPERIO SOCIAL MX | Panel</title>
+<style>
+:root{--bg:#070b13;--panel:#0e1625;--line:#1d2d45;--blue:#258bff;--cyan:#42d8ff;--muted:#91a2ba;--white:#f4f8ff;--green:#35d49a;--red:#ff7777}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#12315a 0,transparent 38%),var(--bg);color:var(--white);font:15px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif}button,input,select{font:inherit}.wrap{max-width:1180px;margin:auto;padding:22px}.top{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:10px 0 24px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.5px}.logo{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(145deg,#1d8dff,#092e63);box-shadow:0 0 28px #1684ff55;font-size:22px}.brand small{display:block;color:var(--cyan);font-size:10px;letter-spacing:2.4px}.nav{display:flex;gap:8px;flex-wrap:wrap}.nav a{color:var(--muted);text-decoration:none;padding:9px 13px;border-radius:10px}.nav a:hover{background:#122642;color:white}.pill{border:1px solid #1c4774;color:#a8d7ff;background:#0c2038;border-radius:99px;padding:7px 12px;font-size:12px}.hero{padding:30px;border:1px solid #1d3d61;border-radius:22px;background:linear-gradient(115deg,#102746,#0b1423 65%);position:relative;overflow:hidden}.eyebrow{color:var(--cyan);font-size:11px;letter-spacing:2px;font-weight:800}.hero h1{font-size:clamp(28px,5vw,44px);line-height:1.08;margin:10px 0}.hero p{color:#b5c5da;max-width:650px;margin:0 0 10px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}.stat,.card{background:linear-gradient(150deg,#101b2c,#0b1320);border:1px solid var(--line);border-radius:16px;padding:17px}.stat span{color:var(--muted);font-size:12px}.stat strong{display:block;font-size:20px;margin-top:5px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:28px 0 13px}.section-head h2{font-size:21px;margin:0}.section-head p{color:var(--muted);font-size:12px;margin:3px 0 0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.service{display:flex;gap:12px;align-items:center}.sicon{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:#122a49;color:#68bdff;font-weight:900;font-size:18px}.service h3{font-size:15px;margin:0}.service p{font-size:12px;color:var(--muted);margin:2px 0 0}.tag{font-size:10px;color:#71e6c0;background:#0c2c2b;border:1px solid #15544d;border-radius:20px;padding:4px 8px}.orderbox{display:grid;grid-template-columns:1.2fr .8fr;gap:14px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field label{display:block;font-size:12px;color:#b5c5da;margin-bottom:6px}.field input,.field select{width:100%;padding:12px;border-radius:10px;border:1px solid #263b57;background:#091321;color:white;outline:none}.field input:focus,.field select:focus{border-color:var(--blue)}.wide{grid-column:1/-1}.hint{font-size:11px;color:var(--muted);margin-top:9px}.btn{border:0;border-radius:11px;padding:11px 16px;background:linear-gradient(100deg,#1676ec,#16a6ef);color:white;font-weight:800;cursor:pointer}.btn.secondary{background:#14243a;border:1px solid #29415e}.btn:disabled{opacity:.5;cursor:not-allowed}.summary{background:#0a1525;border:1px solid #1c3655;border-radius:14px;padding:16px}.summary h3{margin:0 0 12px}.sumrow{display:flex;justify-content:space-between;gap:12px;color:#b7c7dc;padding:7px 0;border-bottom:1px solid #1b2b40}.sumrow strong{color:white;text-align:right}.notice{margin-top:16px;padding:12px 14px;border-radius:12px;background:#171b22;border:1px solid #3b3b36;color:#c8d0dc;font-size:12px}.message{margin-top:12px;padding:11px 13px;border-radius:10px;background:#101e30;color:#c7e6ff;font-size:13px;white-space:pre-wrap}.message.error{background:#321719;color:#ffd0d0;border:1px solid #6c3035}.message.ok{background:#0d2a25;color:#b8f5df;border:1px solid #1a5a4b}.footer{color:#71849d;font-size:11px;text-align:center;padding:28px 0 10px}.hidden{display:none!important}.loginrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.loginrow input{max-width:300px;flex:1;min-width:180px;padding:11px;border-radius:10px;border:1px solid #263b57;background:#091321;color:white}@media(max-width:760px){.wrap{padding:15px}.top{align-items:flex-start;flex-direction:column}.nav{width:100%}.nav a{padding:8px 10px}.stats,.grid,.orderbox{grid-template-columns:1fr}.hero{padding:23px}.formgrid{grid-template-columns:1fr}.wide{grid-column:auto}}
+
+/* IMPERIO SOCIAL MX — FUTURISTIC VISUAL UPGRADE */
+:root{
+ --bg:#030711;--panel:#081426;--line:rgba(55,165,255,.28);
+ --blue:#087cff;--cyan:#28dfff;--gold:#ffbd45;--muted:#a7bad2;
+ --white:#f4f9ff;--green:#35d49a;--red:#ff7777;
+}
+html{scroll-behavior:smooth}
+body{
+ background:
+  radial-gradient(ellipse at 50% -18%,rgba(0,132,255,.30),transparent 42%),
+  radial-gradient(ellipse at 100% 32%,rgba(0,74,155,.22),transparent 38%),
+  radial-gradient(ellipse at 0% 72%,rgba(0,183,255,.10),transparent 34%),
+  linear-gradient(145deg,#02050d 0%,#071426 48%,#020711 100%);
+ background-attachment:fixed;
+}
+body:before{
+ content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.22;
+ background-image:linear-gradient(rgba(55,165,255,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(55,165,255,.10) 1px,transparent 1px);
+ background-size:48px 48px;
+ mask-image:linear-gradient(to bottom,black,transparent 82%);
+}
+.wrap{max-width:1220px;padding:24px}
+.top{
+ position:relative;padding:14px 18px 18px;margin:0 0 24px;
+ border:1px solid rgba(60,170,255,.22);border-radius:20px;
+ background:linear-gradient(110deg,rgba(5,17,35,.92),rgba(8,32,60,.72));
+ box-shadow:0 12px 40px rgba(0,0,0,.25),inset 0 1px rgba(255,255,255,.05);
+ backdrop-filter:blur(16px);
+}
+.brand{font-size:18px;letter-spacing:1.2px;text-shadow:0 0 18px rgba(45,178,255,.25)}
+.logo{
+ width:54px;height:54px;border-radius:17px;font-size:26px;
+ background:linear-gradient(145deg,#20baff 0%,#0757c8 48%,#061b48 100%);
+ border:1px solid rgba(128,220,255,.7);
+ box-shadow:0 0 18px #1684ff88,0 0 42px #1684ff33,inset 0 1px 8px #ffffff55;
+}
+.brand small{font-size:10px;color:#35dcff;letter-spacing:3px;margin-top:3px}
+.nav{gap:5px}
+.nav a{font-weight:750;border:1px solid transparent;transition:.22s ease}
+.nav a:hover,.nav a:focus-visible{
+ color:#fff;background:linear-gradient(120deg,rgba(0,123,255,.22),rgba(0,224,255,.10));
+ border-color:rgba(53,190,255,.42);box-shadow:0 0 18px rgba(0,145,255,.18)
+}
+.pill{
+ border-color:rgba(57,183,255,.45);background:rgba(0,91,170,.18);
+ box-shadow:0 0 20px rgba(0,145,255,.12);font-weight:750
+}
+.hero{
+ min-height:300px;padding:clamp(28px,5vw,58px);
+ border:1px solid rgba(52,177,255,.48);border-radius:28px;
+ background:
+  radial-gradient(circle at 82% 40%,rgba(0,147,255,.22),transparent 29%),
+  linear-gradient(115deg,rgba(8,30,58,.97),rgba(4,12,26,.94) 62%,rgba(5,23,47,.96));
+ box-shadow:0 22px 70px rgba(0,0,0,.38),0 0 34px rgba(0,139,255,.12),inset 0 1px rgba(255,255,255,.08);
+ isolation:isolate;
+}
+.hero:before{
+ content:"";position:absolute;width:310px;height:310px;right:-55px;top:-35px;border-radius:50%;
+ border:1px solid rgba(46,193,255,.38);
+ box-shadow:0 0 0 14px rgba(20,134,255,.045),0 0 0 32px rgba(20,134,255,.035),0 0 65px rgba(0,153,255,.22);
+ background:radial-gradient(circle,rgba(0,150,255,.12),transparent 65%);
+ z-index:-1;
+}
+.hero:after{
+ content:"";position:absolute;right:7%;top:17%;width:180px;height:180px;
+ border-radius:50%;border:2px solid rgba(255,190,70,.55);
+ box-shadow:0 0 24px rgba(255,180,55,.22),inset 0 0 22px rgba(0,160,255,.22);
+ opacity:.55;z-index:-1;
+}
+.eyebrow{color:#36dfff;font-size:12px;letter-spacing:3.2px;text-shadow:0 0 15px #00bfff77}
+.hero h1{font-size:clamp(34px,6vw,58px);letter-spacing:-1.7px;text-shadow:0 4px 25px rgba(0,0,0,.38)}
+.hero h1 span{
+ color:#52caff!important;
+ text-shadow:0 0 24px rgba(0,166,255,.28)
+}
+.hero p{font-size:16px;line-height:1.75;color:#c0d3e9;max-width:680px}
+.stats{gap:16px;margin:20px 0 30px}
+.stat,.card{
+ position:relative;overflow:hidden;
+ background:linear-gradient(145deg,rgba(13,34,60,.92),rgba(5,15,29,.96));
+ border:1px solid rgba(54,143,213,.27);border-radius:19px;
+ box-shadow:0 12px 32px rgba(0,0,0,.22),inset 0 1px rgba(255,255,255,.045);
+}
+.stat:before,.card:before{
+ content:"";position:absolute;left:0;top:0;width:100%;height:1px;
+ background:linear-gradient(90deg,transparent,rgba(45,196,255,.75),rgba(255,190,65,.5),transparent)
+}
+.stat{padding:20px}
+.stat strong{font-size:23px;color:#f8fbff}
+.section-head{margin:34px 0 15px}
+.section-head h2{font-size:23px;letter-spacing:.2px}
+.section-head p{font-size:13px}
+.grid{gap:16px}
+.service{transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+.service:hover{
+ transform:translateY(-4px);border-color:rgba(48,192,255,.65);
+ box-shadow:0 16px 38px rgba(0,0,0,.3),0 0 22px rgba(0,145,255,.13)
+}
+.sicon{
+ border:1px solid rgba(73,188,255,.32);
+ background:linear-gradient(145deg,#0b4e8b,#091b39);
+ color:#71dfff;box-shadow:inset 0 1px 8px rgba(255,255,255,.08),0 0 18px rgba(0,132,255,.15)
+}
+.tag{font-weight:800;white-space:nowrap}
+.btn{
+ position:relative;overflow:hidden;
+ border:1px solid rgba(112,219,255,.45);border-radius:12px;
+ background:linear-gradient(105deg,#0867df 0%,#078fe8 55%,#08b7dc 100%);
+ box-shadow:0 8px 24px rgba(0,119,255,.25),inset 0 1px rgba(255,255,255,.3);
+ transition:transform .18s ease,filter .18s ease,box-shadow .18s ease;
+}
+.btn:after{
+ content:"";position:absolute;top:-60%;left:-35%;width:24%;height:220%;
+ transform:rotate(25deg);background:rgba(255,255,255,.18);transition:left .4s ease
+}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.12);box-shadow:0 12px 30px rgba(0,140,255,.32),0 0 18px rgba(0,210,255,.16)}
+.btn:hover:after{left:120%}
+.btn.secondary{
+ color:#c7eaff;background:linear-gradient(135deg,#102b4a,#0a1a30);
+ border:1px solid rgba(61,156,221,.42);box-shadow:inset 0 1px rgba(255,255,255,.05)
+}
+.field input,.field select,.loginrow input{
+ border:1px solid rgba(70,139,196,.38);border-radius:12px;
+ background:rgba(3,12,25,.86);box-shadow:inset 0 2px 8px rgba(0,0,0,.25);
+ transition:border-color .2s,box-shadow .2s
+}
+.field input:focus,.field select:focus,.loginrow input:focus{
+ border-color:#24baff;box-shadow:0 0 0 3px rgba(20,153,255,.13),0 0 18px rgba(0,153,255,.12)
+}
+.summary{background:linear-gradient(145deg,rgba(8,28,51,.95),rgba(4,13,25,.96));border-color:rgba(53,153,220,.35)}
+.notice{background:rgba(23,39,57,.75);border-color:rgba(255,190,70,.25)}
+.message{border:1px solid rgba(55,160,230,.2)}
+.footer{border-top:1px solid rgba(65,142,196,.16);margin-top:34px;letter-spacing:.5px}
+@media(max-width:760px){
+ .wrap{padding:13px}
+ .top{gap:14px;padding:13px;border-radius:17px}
+ .brand{font-size:16px}
+ .logo{width:48px;height:48px}
+ .nav{display:flex;flex-wrap:nowrap;overflow-x:auto;padding:2px 0 8px;scrollbar-width:thin}
+ .nav a{flex:0 0 auto;font-size:13px}
+ .pill{align-self:flex-start}
+ .hero{min-height:0;padding:27px 22px;border-radius:22px}
+ .hero:before{width:190px;height:190px;right:-75px;top:-25px}
+ .hero:after{width:112px;height:112px;right:5%;top:12%}
+ .hero h1{font-size:clamp(34px,9vw,46px)}
+ .hero p{font-size:15px}
+ .stats{gap:11px}
+ .stat,.card{border-radius:16px}
+ .section-head{align-items:flex-start;flex-direction:column}
+ .section-head .btn{width:100%}
+ .orderbox{gap:12px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{scroll-behavior:auto!important;transition:none!important}
+}
+
+
+.hero{padding-right:min(42%,470px);min-height:370px}
+.hero .mascot{
+ position:absolute;z-index:0;right:-1.5%;bottom:-16%;width:min(48%,510px);
+ height:auto;max-height:125%;object-fit:contain;pointer-events:none;
+ filter:drop-shadow(0 0 24px rgba(0,153,255,.42)) drop-shadow(0 0 32px rgba(255,184,55,.16));
+}
+.hero .eyebrow,.hero h1,.hero p{position:relative;z-index:1}
+@media(max-width:760px){
+ .hero{padding:25px 20px 205px;min-height:480px}
+ .hero .mascot{width:min(92%,410px);max-height:260px;right:2%;bottom:-3%;opacity:.98}
+}
+
+
+/* COMPOSICIÓN IMPERIO — basada en la referencia visual elegida */
+.hero-showcase{
+ min-height:850px;margin-top:8px;padding:28px 34px 26px;
+ border:1px solid rgba(30,164,255,.7);border-radius:27px;overflow:hidden;
+ background:
+  radial-gradient(ellipse at 50% 37%,rgba(0,135,255,.24),transparent 38%),
+  radial-gradient(ellipse at 50% 100%,rgba(255,167,42,.15),transparent 34%),
+  linear-gradient(180deg,#020817 0%,#061a37 53%,#020817 100%);
+ box-shadow:0 0 0 1px rgba(255,190,65,.13),0 0 45px rgba(0,137,255,.22),inset 0 0 55px rgba(0,98,255,.12);
+ isolation:isolate;
+}
+.hero-showcase:before{
+ content:"";position:absolute;z-index:-1;left:50%;top:7%;transform:translateX(-50%);
+ width:min(74vw,720px);aspect-ratio:1;border-radius:50%;
+ border:2px solid rgba(0,170,255,.85);
+ box-shadow:0 0 18px #008dff,0 0 0 14px rgba(0,130,255,.07),0 0 0 32px rgba(0,130,255,.05),inset 0 0 42px rgba(0,160,255,.25);
+ background:radial-gradient(circle,rgba(0,132,255,.18),transparent 68%);
+}
+.hero-showcase:after{
+ content:"";position:absolute;z-index:-1;left:-10%;right:-10%;bottom:13%;height:23%;
+ background:radial-gradient(ellipse,rgba(0,133,255,.26),transparent 65%);
+ border-top:1px solid rgba(0,175,255,.5);filter:blur(2px)
+}
+.showcase-brand{position:relative;z-index:4;display:flex;align-items:center;gap:12px;width:max-content;max-width:65%;text-shadow:0 3px 14px #000}
+.crown-mark{font-size:50px;line-height:1;color:#ffd15b;text-shadow:0 0 15px #ffb52f,0 3px 2px #6d3900}
+.showcase-wordmark{font-weight:1000;font-style:italic;font-size:clamp(25px,4vw,42px);line-height:.82;letter-spacing:-1.5px;color:#f8fbff;-webkit-text-stroke:.5px #9bcfff;text-shadow:0 3px 0 #25374c,0 0 18px rgba(0,150,255,.45)}
+.showcase-wordmark span{color:#ffc34d;text-shadow:0 3px 0 #6c3900,0 0 18px rgba(255,173,35,.35)}
+.showcase-wordmark small{display:block;margin-top:9px;font-size:10px;letter-spacing:2.5px;font-style:normal;color:#eaf5ff;-webkit-text-stroke:0;text-shadow:none}
+.showcase-status{position:absolute;right:28px;top:30px;z-index:5;border:1px solid #138fe9;border-radius:30px;padding:8px 13px;background:rgba(2,16,36,.86);font-size:11px;font-weight:800;color:#d8efff}
+.status-dot{display:inline-block;width:8px;height:8px;margin-right:7px;border-radius:50%;background:#38e89a;box-shadow:0 0 10px #38e89a}
+.hero-showcase .mascot{
+ z-index:2;position:absolute;left:50%;top:9%;bottom:auto;right:auto;
+ transform:translateX(-50%);width:min(76%,700px);height:auto;max-height:56%;
+ object-fit:contain;pointer-events:none;
+ filter:drop-shadow(0 0 20px rgba(0,150,255,.55)) drop-shadow(0 0 25px rgba(255,186,50,.22));
+}
+.showcase-orbit{position:absolute;z-index:1;left:50%;top:37%;transform:translate(-50%,-50%);width:78%;height:32%;border:2px solid rgba(0,161,255,.55);border-radius:50%;box-shadow:0 0 20px rgba(0,150,255,.3);pointer-events:none}
+.orbit-two{width:86%;height:37%;transform:translate(-50%,-50%) rotate(-12deg);border-color:rgba(255,177,55,.38)}
+.showcase-social{position:absolute;z-index:3;display:grid;place-items:center;width:58px;height:58px;border-radius:17px;font-size:29px;font-weight:900;background:linear-gradient(145deg,#0b5fbb,#061c42);border:2px solid #4bcaff;box-shadow:0 0 18px #078cff88}
+.social-like{left:17%;top:24%;color:white;background:linear-gradient(145deg,#ff4668,#9d092a);border-color:#ff9ba9}
+.social-user{right:17%;top:23%;color:white}
+.social-growth{right:9%;top:36%;color:#fff;font-size:43px;background:transparent;border:0;box-shadow:none}
+.showcase-copy{
+ position:relative;z-index:4;margin:390px auto 0;max-width:900px;text-align:center;
+ padding:23px 24px 20px;border:1px solid rgba(35,164,255,.8);border-radius:20px;
+ background:linear-gradient(120deg,rgba(3,19,43,.93),rgba(4,32,66,.84),rgba(3,15,35,.94));
+ box-shadow:0 0 25px rgba(0,139,255,.24),inset 0 0 20px rgba(0,140,255,.12)
+}
+.showcase-kicker{color:#fff;font-size:clamp(13px,2vw,18px);font-weight:950;font-style:italic;letter-spacing:1.1px;text-transform:uppercase;text-shadow:0 0 12px #008dff}
+.showcase-platforms{display:flex;justify-content:center;gap:13px;margin:13px 0 17px}
+.platform{display:grid;place-items:center;width:43px;height:43px;border-radius:12px;font-size:27px;font-weight:950;color:white;background:#07172e;border:2px solid #25aaff;box-shadow:0 0 13px rgba(0,155,255,.5)}
+.platform.ig{border-color:#ed55b6;color:#ff8dd6}.platform.tt{border-color:#48eaff;text-shadow:2px 2px #ff3868}.platform.yt{border-color:#ff4c55;color:#ff4c55}.platform.xx{border-color:#b8d7ef}
+.showcase-copy h1{margin:7px 0 8px;font-size:clamp(23px,4vw,37px);line-height:1.1;text-transform:uppercase;color:#f6fbff}
+.showcase-copy p{margin:0 auto 16px;max-width:690px;color:#c8d9ed;font-size:14px;line-height:1.55}
+.showcase-cta{display:inline-flex;align-items:center;justify-content:center;gap:15px;min-width:270px;padding:13px 22px;border:2px solid #ffc45a;border-radius:12px;background:linear-gradient(100deg,#06204a,#0a65bc,#06204a);box-shadow:0 0 17px rgba(255,177,48,.42),0 0 24px rgba(0,145,255,.35);font-size:17px;text-decoration:none}
+.showcase-cta span{font-size:23px}
+.showcase-benefits{position:relative;z-index:4;display:grid;grid-template-columns:repeat(4,1fr);gap:13px;max-width:900px;margin:17px auto 0}
+.showcase-benefits div{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:105px;padding:10px;border:1px solid #168fe9;border-radius:15px;background:linear-gradient(145deg,rgba(5,31,65,.96),rgba(2,12,29,.96));box-shadow:0 0 16px rgba(0,137,255,.24),inset 0 0 12px rgba(0,142,255,.12);text-align:center}
+.showcase-benefits b{font-size:29px;line-height:1.1;color:#5bd5ff;text-shadow:0 0 12px #008dff}
+.showcase-benefits strong{font-size:13px;line-height:1.15;color:#f5faff;margin-top:5px}
+@media(max-width:760px){
+ .hero-showcase{min-height:770px;padding:20px 14px 18px;border-radius:21px}
+ .showcase-brand{max-width:72%;gap:7px}
+ .crown-mark{font-size:36px}
+ .showcase-wordmark{font-size:clamp(21px,6vw,30px)}
+ .showcase-wordmark small{font-size:8px;letter-spacing:1.5px}
+ .showcase-status{right:12px;top:15px;font-size:9px;padding:6px 8px}
+ .hero-showcase .mascot{top:12%;width:105%;max-height:43%}
+ .showcase-orbit{top:31%;width:95%;height:24%}
+ .orbit-two{width:108%;height:28%}
+ .social-like{left:5%;top:27%;width:43px;height:43px;font-size:22px}
+ .social-user{right:5%;top:27%;width:43px;height:43px;font-size:22px}
+ .social-growth{right:1%;top:39%;font-size:32px}
+ .showcase-copy{margin-top:345px;padding:17px 12px 15px;border-radius:16px}
+ .showcase-platforms{gap:8px;margin:10px 0 12px}
+ .platform{width:35px;height:35px;font-size:22px;border-radius:10px}
+ .showcase-copy h1{font-size:23px}
+ .showcase-copy p{font-size:12px}
+ .showcase-cta{min-width:0;width:90%;font-size:15px}
+ .showcase-benefits{grid-template-columns:repeat(2,1fr);gap:9px;margin-top:12px}
+ .showcase-benefits div{min-height:76px}
+ .showcase-benefits b{font-size:23px}
+ .showcase-benefits strong{font-size:11px}
+}
+
+</style></head><body><main class="wrap">
+<header class="top"><div class="brand"><div class="logo">✦</div><div>IMPERIO SOCIAL MX<small>PANEL DE SERVICIOS DIGITALES</small></div></div><nav class="nav"><a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#pedido">Nuevo pedido</a><a href="#admin">Administrador</a></nav><span class="pill" id="connection">● Comprobando conexión…</span></header>
+<section class="hero hero-showcase" id="inicio">
+  <div class="showcase-brand">
+    <div class="crown-mark">♛</div>
+    <div class="showcase-wordmark">IMPERIO<br><span>SOCIAL MX</span><small>PANEL DE SERVICIOS DIGITALES</small></div>
+  </div>
+  <div class="showcase-status"><span class="status-dot"></span> Plataforma digital</div>
+  <div class="showcase-orbit orbit-one"></div><div class="showcase-orbit orbit-two"></div>
+  <div class="showcase-social social-like">♥</div>
+  <div class="showcase-social social-user">♟+</div>
+  <div class="showcase-social social-growth">↗</div>
+  <img class="mascot" src="/androide-imperio.png" alt="Súper Androide de IMPERIO SOCIAL MX">
+  <div class="showcase-copy">
+    <div class="showcase-kicker">IMPULSAMOS TU PRESENCIA EN REDES SOCIALES</div>
+    <div class="showcase-platforms" aria-label="Plataformas disponibles">
+      <span class="platform fb">f</span><span class="platform ig">◎</span><span class="platform tt">♪</span><span class="platform yt">▶</span><span class="platform xx">X</span>
+    </div>
+    <h1>Potencia tu presencia digital</h1>
+    <p>Administra tus servicios para redes sociales desde un solo lugar. Consulta opciones, prepara pedidos y lleva el seguimiento de tus solicitudes.</p>
+    <a class="btn showcase-cta" href="#pedido">🚀 Crear un pedido <span>→</span></a>
+  </div>
+  <div class="showcase-benefits">
+    <div><b>♟</b><strong>Más<br>Seguidores</strong></div>
+    <div><b>👍</b><strong>Más<br>Likes</strong></div>
+    <div><b>◉</b><strong>Más<br>Vistas</strong></div>
+    <div><b>➦</b><strong>Más<br>Compartidos</strong></div>
+  </div>
+</section>
+<section class="stats"><div class="stat"><span>Servicios del proveedor</span><strong id="serviceCount">—</strong></div><div class="stat"><span>Saldo del proveedor</span><strong id="balance">Solo administrador</strong></div><div class="stat"><span>Conexión</span><strong id="apiState">Revisando…</strong></div></section>
+<div class="section-head" id="servicios"><div><h2>Catálogo de servicios</h2><p>Datos obtenidos directamente desde IGProvider.</p></div><button class="btn secondary" id="refresh">Actualizar catálogo</button></div><section class="grid" id="serviceGrid"><article class="card">Cargando servicios…</article></section>
+<div class="section-head" id="pedido"><div><h2>Enviar pedido de prueba</h2><p>Esta primera integración está protegida para uso del administrador.</p></div><span class="tag">PRUEBA ADMINISTRATIVA</span></div>
+<section class="orderbox"><div class="card"><div class="formgrid"><div class="field wide"><label>Servicio del proveedor</label><select id="service"><option value="">Cargando servicios…</option></select></div><div class="field wide"><label>Enlace de perfil o publicación</label><input id="link" type="url" placeholder="https://…"></div><div class="field"><label>Cantidad</label><input id="qty" type="number" min="1" value="1000"></div></div><p class="hint">Verifica el ID, mínimo y máximo del servicio antes de enviar. El pedido real descuenta saldo del proveedor.</p><button class="btn" id="sendOrder" disabled>Enviar pedido de prueba</button><div id="orderMsg" aria-live="polite"></div></div>
+<aside class="summary"><h3>Detalle del servicio</h3><div class="sumrow"><span>ID</span><strong id="sId">—</strong></div><div class="sumrow"><span>Tipo</span><strong id="sType">—</strong></div><div class="sumrow"><span>Tarifa proveedor</span><strong id="sRate">—</strong></div><div class="sumrow"><span>Mínimo / máximo</span><strong id="sLimits">—</strong></div><div class="sumrow"><span>Recarga</span><strong id="sRefill">—</strong></div><div class="notice">No se ha integrado el cobro a clientes ni el registro de cuentas. No publiques el formulario de pedidos para clientes hasta implementar esas funciones y sus controles.</div></aside></section>
+<div class="section-head" id="admin"><div><h2>Acceso de administrador</h2><p>Necesario para consultar saldo y enviar pedidos de prueba.</p></div></div><section class="card"><div id="loginArea"><p style="margin-top:0;color:#b5c5da">Inicia sesión con la contraseña de administrador configurada como secreto ADMIN_PASSWORD en Cloudflare.</p><div class="loginrow"><input id="password" type="password" placeholder="Contraseña de administrador" autocomplete="current-password"><button class="btn" id="login">Entrar</button></div></div><div id="adminArea" class="hidden"><p class="message ok">Sesión de administrador activa.</p><button class="btn secondary" id="getBalance">Consultar saldo</button> <button class="btn secondary" id="logout">Cerrar sesión</button></div><div id="adminMsg" aria-live="polite"></div></section>
+<footer class="footer">© 2026 IMPERIO SOCIAL MX · Integración de proveedor en fase de prueba.</footer></main>
+<script>
+const $=id=>document.getElementById(id);let services=[];let logged=false;
+async function api(url,opts={}){const r=await fetch(url,{...opts,headers:{'Content-Type':'application/json',...(opts.headers||{})}});const d=await r.json().catch(()=>({error:'Respuesta no válida del servidor.'}));if(!r.ok)throw new Error(d.error||'Error de conexión');return d}
+function msg(id,text,type=''){const el=$(id);el.className='message '+type;el.textContent=text}
+function renderServices(){ $('serviceCount').textContent=services.length.toLocaleString('es-MX');$('service').innerHTML='<option value="">Selecciona un servicio…</option>';services.forEach(s=>{const o=document.createElement('option');o.value=s.service;o.textContent=`#${s.service} · ${s.name||'Servicio'} · ${s.category||'General'}`;$('service').append(o)});$('serviceGrid').innerHTML='';services.slice(0,30).forEach(s=>{const a=document.createElement('article');a.className='card service';const icon=document.createElement('div');icon.className='sicon';icon.textContent='✦';const content=document.createElement('div');const h=document.createElement('h3');h.textContent=s.name||'Servicio';const p=document.createElement('p');p.textContent=`ID ${s.service} · ${s.category||s.type||'Servicio'}`;content.append(h,p);const tag=document.createElement('span');tag.className='tag';tag.textContent=`${s.rate??'—'} USD`;a.append(icon,content,tag);$('serviceGrid').append(a)});if(services.length>30){const p=document.createElement('p');p.className='hint';p.textContent=`Mostrando 30 de ${services.length} servicios. Usa el selector para encontrar los demás.`;$('serviceGrid').append(p)}}
+async function loadServices(){try{const d=await api('/api/services');services=Array.isArray(d.services)?d.services:[];renderServices();$('connection').textContent='● API conectada';$('apiState').textContent='Conectada'}catch(e){$('connection').textContent='● Error de conexión';$('apiState').textContent='Revisar servidor';$('serviceGrid').textContent=e.message;$('service').innerHTML='<option value="">No se pudo cargar</option>'}}
+function selected(){return services.find(s=>String(s.service)===$('service').value)}
+$('service').addEventListener('change',()=>{const s=selected();$('sId').textContent=s?.service??'—';$('sType').textContent=s?.type??'—';$('sRate').textContent=s?.rate!=null?`${s.rate} USD (tarifa del proveedor)`:'—';$('sLimits').textContent=s?`${s.min??'—'} / ${s.max??'—'}`:'—';$('sRefill').textContent=s?(s.refill?'Sí':'No'):'—';$('sendOrder').disabled=!s||!logged});
+$('login').onclick=async()=>{try{await api('/api/login',{method:'POST',body:JSON.stringify({password:$('password').value})});logged=true;$('loginArea').classList.add('hidden');$('adminArea').classList.remove('hidden');$('sendOrder').disabled=!selected();msg('adminMsg','Acceso concedido.','ok');}catch(e){msg('adminMsg',e.message,'error')}};
+$('logout').onclick=async()=>{try{await api('/api/logout',{method:'POST',body:JSON.stringify({})})}catch(e){}logged=false;$('loginArea').classList.remove('hidden');$('adminArea').classList.add('hidden');$('sendOrder').disabled=true;$('balance').textContent='Solo administrador';msg('adminMsg','Sesión cerrada.');};
+$('getBalance').onclick=async()=>{try{const d=await api('/api/balance');const b=d.balance;$('balance').textContent=b.balance!=null?`${b.balance} ${b.currency||''}`:'Respuesta recibida';msg('adminMsg','Saldo actualizado.','ok')}catch(e){msg('adminMsg',e.message,'error')}};
+$('sendOrder').onclick=async()=>{const s=selected();if(!s)return;const quantity=Number($('qty').value);if(!quantity||quantity<Number(s.min||1)||quantity>Number(s.max||Number.MAX_SAFE_INTEGER)){msg('orderMsg',`La cantidad debe estar entre ${s.min||1} y ${s.max||'el máximo permitido'}.`,'error');return}if(!confirm(`Vas a enviar un pedido REAL al proveedor para el servicio #${s.service}, cantidad ${quantity}. ¿Continuar?`))return;try{ $('sendOrder').disabled=true;const d=await api('/api/order',{method:'POST',body:JSON.stringify({service:Number(s.service),link:$('link').value.trim(),quantity})});const r=d.result;msg('orderMsg',r.order?`Pedido enviado. ID de pedido: ${r.order}`:JSON.stringify(r,null,2), 'ok')}catch(e){msg('orderMsg',e.message,'error')}finally{$('sendOrder').disabled=!logged||!selected()}};
+$('refresh').onclick=loadServices;loadServices();
+</script></body></html>
